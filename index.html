@@ -143,6 +143,114 @@
             margin-bottom: 15px;
             box-shadow: 0 2px 8px rgba(0,0,0,0.15);
        }
+
+
+        /* AJUSTES PARA CELULARES */
+        @media (max-width: 767px) {
+
+        /* Encabezado */
+        .encabezado {
+        min-height: auto;
+        padding: 20px 15px;
+        gap: 12px;
+        flex-direction: column;
+        text-align: center;
+        }
+
+        .logo {
+        width: 125px;
+        height: 125px;
+       }
+
+       .info-marca h1 {
+        font-size: 38px;
+        letter-spacing: 2px;
+       }
+
+        .info-marca p {
+        font-size: 19px;
+        line-height: 1.4;
+       }
+
+    .info-marca span {
+        font-size: 13px;
+    }
+
+    /* Barra de navegación */
+    .caja1 {
+        height: auto;
+        padding: 0;
+    }
+
+    .navbar {
+        padding: 12px;
+    }
+
+    .mi-nombre {
+        font-size: 16px;
+    }
+
+    /* Menú lateral */
+    .caja2 {
+        min-height: auto;
+        height: auto;
+        padding: 15px;
+    }
+
+    .btn-group-vertical {
+        width: 100%;
+        position: static !important;
+    }
+
+    .boton-arteca {
+        width: 100%;
+        text-align: left;
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    /* Área de documentos */
+    .caja3 {
+        min-height: auto;
+        height: auto;
+        padding: 12px;
+        width: 100%;
+    }
+
+    .documento {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 20px;
+    }
+
+    .documento h3 {
+        font-size: 21px;
+    }
+
+    .visor-pdf {
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .visor-pdf canvas {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Evitar desplazamiento horizontal */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Pie de página */
+    .caja4 {
+        text-align: center;
+    }
+
+    .footer-info h2 {
+        font-size: 24px;
+    }
+}
     </style>
   </head>
   <body>
@@ -187,7 +295,7 @@
 
         </div>
             </div>
-            <div class="col-9 col-sm-9 col-md-9 col-lg-9 col-xl-9 col-xxl-9 caja3">
+            <div class="col-12 col-md-9 caja3">
                 <!-- INVESTIGACIÓN -->
             <section id="investigacion" class="documento">
             <h3>Investigación</h3>
